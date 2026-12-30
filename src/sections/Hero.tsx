@@ -53,7 +53,7 @@ export const Hero = () => (
               </li>
             ))}
           </ul>
-          <Link data-parallax to="/runs/saturday-hills" className="flex w-full max-w-75 flex-col gap-3.5 rounded-tile bg-white p-5 max-md:order-first md:w-75">
+          <Link data-parallax to="/runs/saturday-hills" className="flex w-full max-w-75 flex-col gap-3.5 rounded-tile bg-white p-5 max-md:order-first md:w-75 md:shrink-0">
             <span className="flex items-center justify-between">
               <span className="t-tiny font-medium text-mute">This Saturday</span>
               <Chip tone="heather" size="xs">Free</Chip>

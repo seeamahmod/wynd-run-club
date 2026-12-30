@@ -159,7 +159,7 @@ export const Tabs = <T extends string>({ label, options, value, onChange, classN
         type="button"
         aria-pressed={value === o.value}
         onClick={() => onChange(o.value)}
-        className={`inline-flex min-h-[38px] items-center gap-2 rounded-full px-[18px] text-[14px] leading-[1.3] font-medium whitespace-nowrap transition-colors duration-300 max-md:min-h-11 max-[380px]:px-3.5 ${value === o.value ? "bg-ink text-white" : "text-ink hover:bg-paper"}`}
+        className={`inline-flex min-h-[38px] items-center gap-2 rounded-full px-[18px] text-[14px] leading-[1.3] font-medium whitespace-nowrap transition-colors duration-300 max-md:min-h-11 max-sm:px-[11px] ${value === o.value ? "bg-ink text-white" : "text-ink hover:bg-paper"}`}
       >
         {o.label}
       </button>

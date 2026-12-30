@@ -178,7 +178,7 @@ export const routes: Route[] = [
     high: "about 160 m",
     surface: "Woodland path, roots, a few steps",
     shape: "Figure of eight",
-    line: "A wood with a tower in it, ten minutes from a ring road.",
+    line: "A wood with a tower in it, ten minutes from a main road.",
     about: [
       "Corstorphine is the hill people forget, which suits us. It is all trees, with a stone tower at the top put up in memory of Sir Walter Scott, and more small paths than anyone has managed to count.",
       "We run it as a figure of eight so that nobody can get properly lost. People have still managed.",
