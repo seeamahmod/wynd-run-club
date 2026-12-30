@@ -9,7 +9,7 @@ export const Closing = () => (
         <Photo name="summit" alt="A runner on a grassy summit looks over a misty valley at sunrise" sizes="(min-width: 1366px) 1320px, 100vw" className="lg:!object-center" />
         <div aria-hidden="true" className="absolute inset-0 bg-linear-to-r from-shade/62 via-shade/10 via-60% to-transparent max-lg:via-shade/40 max-lg:to-shade/25" />
         <div aria-hidden="true" className="absolute inset-0 bg-linear-to-t from-shade/45 to-transparent to-45% lg:right-[35%]" />
-        <div aria-hidden="true" className="absolute top-0 left-0 h-56 w-full max-w-[760px] bg-[radial-gradient(farthest-side_at_28%_30%,rgb(31_26_33/0.52),rgb(31_26_33/0.34)_50%,transparent)]" />
+        <div aria-hidden="true" className="absolute top-0 left-0 h-72 w-full max-w-[1040px] bg-[radial-gradient(farthest-side_at_20%_24%,rgb(31_26_33/0.52),rgb(31_26_33/0.34)_50%,transparent)]" />
         <Haar className="top-[44%] right-0 left-[48%] h-[24%] max-lg:hidden" />
         <Eyebrow dot="bg-ochre" count="09" countClass="text-white" className="relative">
           Saturday 07:30 · Holyrood Park
