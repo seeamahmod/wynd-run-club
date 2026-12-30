@@ -1,0 +1,162 @@
+{
+  "coffee": [
+    1024,
+    1280
+  ],
+  "hero": [
+    1536,
+    864
+  ],
+  "kit-bottle": [
+    1280,
+    1600
+  ],
+  "kit-cap": [
+    1600,
+    1600
+  ],
+  "kit-fleece": [
+    1600,
+    1600
+  ],
+  "kit-gloves": [
+    1200,
+    1600
+  ],
+  "kit-hat": [
+    1009,
+    1009
+  ],
+  "kit-mug": [
+    1600,
+    1600
+  ],
+  "kit-shell": [
+    1600,
+    1600
+  ],
+  "kit-tee": [
+    1600,
+    1600
+  ],
+  "kit-tote": [
+    1600,
+    1600
+  ],
+  "leader-ailsa": [
+    1024,
+    1024
+  ],
+  "leader-callum": [
+    1024,
+    1024
+  ],
+  "leader-dougie": [
+    1244,
+    1600
+  ],
+  "leader-hannah": [
+    1024,
+    1024
+  ],
+  "leader-moira": [
+    1024,
+    1024
+  ],
+  "leader-morven": [
+    896,
+    1344
+  ],
+  "leader-ruaridh": [
+    1200,
+    1600
+  ],
+  "leader-yusuf": [
+    1024,
+    1024
+  ],
+  "leith-easy-miles": [
+    1024,
+    1280
+  ],
+  "old-town-stairs": [
+    1024,
+    1280
+  ],
+  "pentland-long-run": [
+    1024,
+    1280
+  ],
+  "post-breakfast": [
+    1600,
+    1600
+  ],
+  "post-dark": [
+    736,
+    1312
+  ],
+  "post-haar": [
+    1600,
+    1600
+  ],
+  "post-lambs": [
+    1280,
+    1600
+  ],
+  "post-map": [
+    1205,
+    1600
+  ],
+  "post-moor": [
+    1600,
+    903
+  ],
+  "post-pace": [
+    1024,
+    1365
+  ],
+  "post-uphill": [
+    992,
+    1200
+  ],
+  "route-blackford": [
+    1067,
+    1600
+  ],
+  "route-canal": [
+    1200,
+    960
+  ],
+  "route-corstorphine": [
+    1600,
+    897
+  ],
+  "route-portobello": [
+    864,
+    1408
+  ],
+  "run-blackford": [
+    928,
+    1232
+  ],
+  "run-canal": [
+    1024,
+    1024
+  ],
+  "run-corstorphine": [
+    704,
+    1080
+  ],
+  "run-portobello": [
+    1024,
+    1024
+  ],
+  "saturday-hills": [
+    1024,
+    1280
+  ],
+  "summit": [
+    1536,
+    864
+  ]
+}
