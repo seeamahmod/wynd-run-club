@@ -26,7 +26,7 @@ export function WeeklyRuns() {
         <SectionHead label="Weekly runs" count="02" title={"Six runs a week.\nPick your hill."}>
           <div className="flex flex-col gap-5 lg:items-end">
             <Tabs label="Kind of run" options={filters} value={filter} onChange={choose} className="self-start lg:self-end" />
-            <Pager now={index + 1} count={shown.length} start={start} end={end} onMove={(step) => goTo(index + step)} what="Run" className="max-lg:justify-between" />
+            <Pager now={index + 1} count={shown.length} start={start} end={end} onMove={(step) => goTo(index + step)} what="Run" className="max-lg:[&>p]:mr-auto" />
           </div>
         </SectionHead>
       </div>

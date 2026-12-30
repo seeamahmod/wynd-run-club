@@ -24,10 +24,10 @@ function takesPlace(run: Run, day: Date) {
 const label = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 
 /** The next dates of a run, from tomorrow. Call it in the browser only: it uses the visitor's own calendar. */
-export function nextDates(run: Run, how = 6) {
+export function nextDates(run: Run, amount = 6) {
   const found: { value: string; label: string }[] = [];
   const day = new Date();
-  for (let i = 0; i < 430 && found.length < how; i++) {
+  for (let i = 0; i < 430 && found.length < amount; i++) {
     day.setDate(day.getDate() + 1);
     if (takesPlace(run, day)) {
       const value = [day.getFullYear(), day.getMonth() + 1, day.getDate()].map((n) => String(n).padStart(2, "0")).join("-");

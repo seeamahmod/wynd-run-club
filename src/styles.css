@@ -27,6 +27,12 @@
   --color-ochre: #d6a84a;
   --color-leaf: #5e8c61;
   --color-rust: #a63a24;
+  /* Gradients over photos */
+  --color-shade: #1f1a21;
+  /* The runners on the hero line, group colours made light enough for a dark photo */
+  --color-dot-sand: #f1d79a;
+  --color-dot-moss: #b9d0b3;
+  --color-dot-heather: #d3a6cb;
 
   --font-display: "Manrope", "Arial", sans-serif;
   --font-sans: "DM Sans", "Arial", sans-serif;
@@ -104,8 +110,10 @@
 }
 
 /* Sticky parts stand below the header while it shows and move up when it leaves. */
-.under-header { top: calc(76px + var(--gap, 24px)); transition: top 0.5s var(--ease-out-soft); }
-body:has(header[data-hidden]) .under-header { top: var(--gap, 24px); }
+@media (width >= 1024px) {
+  .under-header { top: 100px; transition: top 0.5s var(--ease-out-soft); }
+  body:has(header[data-hidden]) .under-header { top: 24px; }
+}
 
 /* Route names. The list is there three times, so one third is a seamless loop on wide screens too. */
 @keyframes marquee { to { transform: translateX(-33.3333%); } }
@@ -118,7 +126,7 @@ body:has(header[data-hidden]) .under-header { top: var(--gap, 24px); }
 .haar { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   .haar { display: block; }
-  .haar-bank { background: radial-gradient(closest-side, rgb(239 235 238 / 0.62), rgb(239 235 238 / 0.28) 55%, transparent); animation: haar 26s ease-in-out infinite alternate; }
+  .haar-bank { background: radial-gradient(closest-side, rgb(239 235 238 / 0.5), rgb(239 235 238 / 0.2) 55%, transparent); animation: haar 26s ease-in-out infinite alternate; }
   .haar-bank + .haar-bank { animation-duration: 34s; animation-direction: alternate-reverse; }
 }
 @keyframes haar { from { transform: translateX(-4%); } to { transform: translateX(5%); } }

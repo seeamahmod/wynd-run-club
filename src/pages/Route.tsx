@@ -44,10 +44,7 @@ export function RoutePage() {
         </div>
       </header>
 
-      <section aria-labelledby="profile" className="wrap mt-10 lg:mt-14">
-        <h2 id="profile" className="sr-only">
-          Elevation profile
-        </h2>
+      <section aria-label="Elevation profile" className="wrap mt-10 lg:mt-14">
         <Elevation route={route} />
         <p className="t-small mt-4 text-mute">Move along the line to see how far and how high. Heights are approximate.</p>
       </section>

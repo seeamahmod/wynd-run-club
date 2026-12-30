@@ -19,10 +19,7 @@ export function RunsPage() {
         <ButtonLink to="/first-run">Join a free run</ButtonLink>
       </PageHead>
 
-      <section aria-labelledby="week" className="wrap pb-18 lg:pb-24">
-        <h2 id="week" className="sr-only">
-          The week, day by day
-        </h2>
+      <section aria-label="The week, day by day" className="wrap pb-18 lg:pb-24">
         <ol className="grid gap-2 lg:grid-cols-7">
           {weekDays.map((day) => {
             const run = weeklyRuns.find((r) => r.day === day);
@@ -65,13 +62,13 @@ export function RunsPage() {
               options={(["All", ...terrains] as Filter[]).map((t) => ({ value: t, label: `${t} ${count(t)}` }))}
             />
           </div>
-          <p aria-live="polite" className="sr-only">
+          <div aria-live="polite" className="sr-only">
             {shown.length} runs shown
-          </p>
+          </div>
           <ul className="mt-10 grid gap-x-4 gap-y-12 sm:grid-cols-2 md:gap-x-6 lg:mt-14 lg:grid-cols-3 desk:grid-cols-4">
             {shown.map((run) => (
               <li key={run.slug} className="[&_li>span]:bg-paper">
-                <RunCard run={run} number={String(runs.indexOf(run) + 1).padStart(2, "0")} />
+                <RunCard run={run} number={String(runs.indexOf(run) + 1).padStart(2, "0")} sizes="(min-width: 1366px) 312px, (min-width: 640px) 45vw, 100vw" />
               </li>
             ))}
           </ul>

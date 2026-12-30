@@ -112,7 +112,7 @@ export function FirstRunPage() {
         </section>
         <aside aria-label="Good to know" className="under-header overflow-hidden rounded-photo bg-heather-soft lg:sticky">
           <div className="relative aspect-4/3">
-            <Photo name="coffee" alt="Four runners share a joke over coffee after a run" sizes="(min-width: 1024px) 480px, 100vw" at="50% 45%" />
+            <Photo name="coffee" alt="Four runners share a joke over coffee after a run" sizes="(min-width: 1024px) 660px, 100vw" at="50% 45%" />
           </div>
           <div className="flex flex-col gap-4 p-6 md:p-8">
             <h2 className="t-h3">Three things people ask</h2>

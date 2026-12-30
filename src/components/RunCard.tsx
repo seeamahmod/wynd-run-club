@@ -6,11 +6,11 @@ import { Photo } from "./Photo";
 import { ArrowCircle, Chip } from "./ui";
 
 /** Photo card of a run. The whole card is one link. */
-export const RunCard = ({ run, number, className = "" }: { run: Run; number: string; className?: string }) => (
-  <article className={`group relative flex flex-col gap-5 ${className}`}>
+export const RunCard = ({ run, number, sizes = "(min-width: 768px) 400px, 82vw" }: { run: Run; number: string; sizes?: string }) => (
+  <article className="group relative flex flex-col gap-5">
     <div className="relative flex aspect-5/6 flex-col justify-between overflow-hidden rounded-card p-4">
-      <Photo name={run.photo} alt={run.alt} sizes="(min-width: 768px) 400px, 82vw" className="origin-top transition-transform duration-[1.2s] ease-out-soft group-hover:scale-[1.03]" />
-      <div aria-hidden="true" className="absolute inset-0 bg-linear-to-b from-transparent from-60% to-[#1f1a21]/60" />
+      <Photo name={run.photo} alt={run.alt} sizes={sizes} className="origin-top transition-transform duration-[1.2s] ease-out-soft group-hover:scale-[1.03]" />
+      <div aria-hidden="true" className="absolute inset-0 bg-linear-to-b from-transparent from-55% to-shade/75" />
       <div className="relative flex flex-wrap items-start justify-between gap-2">
         <Chip>{run.when}</Chip>
         <Chip tone="shade" dot="bg-ochre">{run.badge}</Chip>

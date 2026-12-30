@@ -1,4 +1,4 @@
-import type { ButtonHTMLAttributes, ReactNode } from "react";
+import { Fragment, type ButtonHTMLAttributes, type ReactNode } from "react";
 import { Link, type LinkProps } from "react-router-dom";
 import type { Tone as PersonTone } from "../data/leaders";
 import { ArrowLeftIcon, ArrowRightIcon, CheckIcon } from "./icons";
@@ -42,7 +42,7 @@ export const PlainButton = ({ className = "", ...rest }: ButtonHTMLAttributes<HT
 
 /** Text link inside pages, underlined so it is easy to find. */
 export const TextLink = ({ className = "", ...rest }: LinkProps) => (
-  <Link className={`font-medium underline decoration-heather/50 decoration-1 underline-offset-4 transition-colors duration-300 hover:text-heather ${className}`} {...rest} />
+  <Link className={`py-1 font-medium underline decoration-heather/50 decoration-1 underline-offset-4 transition-colors duration-300 hover:text-heather ${className}`} {...rest} />
 );
 
 export const ArrowCircle = ({ className = "size-10 border border-line", icon = 13 }: { className?: string; icon?: number }) => (
@@ -65,12 +65,13 @@ const chips = {
   heather: "bg-heather-soft text-ink",
   line: "border border-line bg-white text-ink",
   glass: "border border-white/32 bg-white/16 text-white",
-  shade: "bg-ink/55 text-white",
+  shade: "bg-ink/62 text-white",
+  sky: "border border-white/32 bg-ink/40 text-white",
 };
 const chipSizes = { s: "px-3 py-1.5 t-tiny", m: "px-3.5 py-2 t-small", xs: "px-2.5 py-1 t-micro" };
 
 export const Chip = ({ children, tone = "white", size = "s", dot, className = "" }: { children: ReactNode; tone?: keyof typeof chips; size?: keyof typeof chipSizes; dot?: string; className?: string }) => (
-  <span className={`inline-flex items-center gap-1.5 rounded-full font-medium whitespace-nowrap ${chips[tone]} ${chipSizes[size]} ${tone === "line" || tone === "glass" ? "-outline-offset-1" : ""} ${className}`}>
+  <span className={`inline-flex items-center gap-1.5 rounded-full font-medium whitespace-nowrap ${chips[tone]} ${chipSizes[size]} ${tone === "line" || tone === "glass" || tone === "sky" ? "-outline-offset-1" : ""} ${className}`}>
     {dot && <span aria-hidden="true" className={`size-1.5 shrink-0 rounded-full ${dot}`} />}
     {children}
   </span>
@@ -97,13 +98,22 @@ export const Checklist = ({ items, className = "", dark = false }: { items: read
   </ul>
 );
 
+/** Line breaks of a title as real breaks, so they stay when the heading is split into lines. */
+export const Lines = ({ text }: { text: string }) =>
+  text.split("\n").map((line, i) => (
+    <Fragment key={line}>
+      {i > 0 && <br />}
+      {line}
+    </Fragment>
+  ));
+
 /** Section heading with the small label, and room for a paragraph or control on the right. */
 export const SectionHead = ({ label, count, title, children, split = true }: { label: string; count?: string; title: string; children?: ReactNode; split?: boolean }) => (
   <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
     <div className="flex flex-col gap-5">
       <Eyebrow count={count}>{label}</Eyebrow>
-      <h2 {...(split ? { "data-split": "" } : {})} className="t-h2 whitespace-pre-line">
-        {title}
+      <h2 {...(split ? { "data-split": "" } : {})} className="t-h2">
+        <Lines text={title} />
       </h2>
     </div>
     {children}

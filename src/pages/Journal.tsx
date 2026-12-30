@@ -56,7 +56,7 @@ export function JournalPage() {
                 </h2>
                 <p className="t-small text-heather">{a.topic}</p>
               </div>
-              <p className="t-15 text-mute max-lg:hidden">{a.intro.split(". ")[0].replace(/\.$/, "")}.</p>
+              <p className="t-15 text-mute max-lg:hidden">{a.intro}</p>
               <div className="lg:justify-self-end max-lg:col-start-2">
                 <Meta article={a} />
               </div>

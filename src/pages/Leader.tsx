@@ -30,7 +30,7 @@ export function LeaderPage() {
           </p>
           <blockquote className="t-statement mt-10 text-heather lg:mt-auto lg:pt-10">“{person.quote}”</blockquote>
         </div>
-        <div className="relative aspect-4/5 overflow-hidden rounded-photo bg-heather-soft max-lg:order-first max-lg:max-h-[560px] max-lg:w-full">
+        <div className="relative aspect-4/5 overflow-hidden rounded-photo bg-heather-soft max-lg:order-first w-full max-lg:max-w-[560px]">
           <Photo name={person.photo} alt={person.alt} priority sizes="(min-width: 1024px) 560px, 100vw" />
         </div>
       </div>

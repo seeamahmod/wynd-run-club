@@ -41,15 +41,15 @@ export const Hero = () => (
 
       <div data-scale className="relative mt-10 flex min-h-[620px] flex-col justify-between overflow-hidden rounded-photo md:min-h-[600px] lg:mt-14 lg:h-160">
         <Photo name="hero" alt="Six runners climb the side of Arthur's Seat at sunrise, with the spires of Edinburgh in the mist below" sizes="(min-width: 1366px) 1320px, 100vw" priority at="12% 50%" className="lg:!object-center" />
-        <div aria-hidden="true" className="absolute inset-0 bg-linear-to-b from-[#1f1a21]/5 to-[#1f1a21]/50" />
-        <div aria-hidden="true" className="absolute top-0 left-0 h-60 w-full max-w-[860px] bg-[radial-gradient(farthest-side_at_22%_0%,rgb(31_26_33/0.62),rgb(31_26_33/0.4)_45%,transparent)]" />
-        <Haar className="inset-x-0 top-[44%] h-[26%]" />
+        <div aria-hidden="true" className="absolute inset-0 bg-linear-to-b from-shade/5 to-shade/50" />
+        <div aria-hidden="true" className="absolute top-0 left-0 h-60 w-full max-w-[860px] bg-[radial-gradient(farthest-side_at_22%_0%,rgb(31_26_33/0.34),rgb(31_26_33/0.2)_45%,transparent)]" />
+        <Haar className="inset-x-0 top-[49%] h-[19%]" />
 
         <div className="relative flex flex-col gap-4 p-4 md:flex-row md:items-start md:justify-between md:p-8">
           <ul className="flex flex-wrap gap-2">
             {["Arthur's Seat", "8.4 km", "251 m climb", "All paces"].map((t) => (
               <li key={t} className="flex">
-                <Chip tone="glass" size="m">{t}</Chip>
+                <Chip tone="sky" size="m">{t}</Chip>
               </li>
             ))}
           </ul>

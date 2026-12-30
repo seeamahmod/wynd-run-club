@@ -1,4 +1,4 @@
-import { useId, useState, type PointerEvent } from "react";
+import { useState, type PointerEvent } from "react";
 import type { Route } from "../data/routes";
 import { heightAt, linePath, scaleFor, type Scale } from "../lib/profile";
 
@@ -23,7 +23,6 @@ export const MiniElevation = ({ route, className = "h-16" }: { route: Route; cla
 
 /** The route from the side. Hover, drag, tap or use the arrow keys: the dot shows distance and height. */
 export function Elevation({ route }: { route: Route }) {
-  const id = useId();
   const scale = scaleFor(route.profile);
   const top = route.profile.reduce((a, b) => (b[1] > a[1] ? b : a));
   const [km, setKm] = useState<number>(top[0]);
@@ -41,11 +40,11 @@ export function Elevation({ route }: { route: Route }) {
   return (
     <div className="rounded-photo bg-white p-5 md:p-8">
       <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-2">
-        <p className="flex items-baseline gap-5 tabular-nums">
-          <span className="t-stat min-w-[4.2ch]">{km.toFixed(1)}</span>
-          <span className="-ml-3 text-mute">km</span>
-          <span className="t-stat min-w-[2.4ch]">{metres}</span>
-          <span className="-ml-3 text-mute">m</span>
+        <p className="flex items-baseline gap-2 tabular-nums">
+          <span className="t-stat">{km.toFixed(1)}</span>
+          <span className="mr-4 text-mute">km</span>
+          <span className="t-stat">{metres}</span>
+          <span className="text-mute">m</span>
         </p>
         <p className="t-15 text-mute">
           <span className="font-medium text-ink">{near.name}.</span> {near.note}
@@ -55,12 +54,9 @@ export function Elevation({ route }: { route: Route }) {
         <Shape route={route} scale={scale} />
         <span aria-hidden="true" className="absolute inset-y-0 w-px bg-ink/25" style={{ left: `${across}%` }} />
         <span aria-hidden="true" className="absolute -mt-2 -ml-2 size-4 rounded-full border-[3px] border-white bg-ochre shadow-[0_1px_6px_rgb(31_27_34/0.35)]" style={{ left: `${across}%`, top: `${down}%` }} />
-        <label htmlFor={id} className="sr-only">
-          Move along the route
-        </label>
         <input
-          id={id}
           type="range"
+          aria-label="Move along the route"
           min={0}
           max={route.km}
           step={0.05}

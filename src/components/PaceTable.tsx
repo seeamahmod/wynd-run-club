@@ -47,7 +47,7 @@ export const PaceTable = ({ tone = "bg-paper", heading: Heading = "h3" }: { tone
             </div>
             <Link to={paths.group(g.slug)} className="t-15 mt-6 flex items-center justify-between gap-2.5 border-t border-line pt-5 leading-[1.4] font-medium whitespace-nowrap after:absolute after:inset-0 lg:mt-0 lg:justify-end lg:border-0 lg:pt-0">
               Join {g.name}
-              <ArrowCircle className="size-10 bg-white group-hover:bg-ink group-hover:text-white" />
+              <ArrowCircle className={`size-10 ${tone === "bg-white" ? "bg-paper" : "bg-white"} group-hover:bg-ink group-hover:text-white`} />
             </Link>
           </li>
         );

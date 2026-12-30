@@ -10,9 +10,9 @@ const PEAK = 720;
 /* The four groups, first the one that gets there first. Seconds to the top and where each one waits. */
 const climbers = [
   { name: "ridge", colour: "bg-white", seconds: 3.4, waits: 34 },
-  { name: "granite", colour: "bg-[#f1d79a]", seconds: 4.1, waits: 12 },
-  { name: "thistle", colour: "bg-[#b9d0b3]", seconds: 4.9, waits: -12 },
-  { name: "heather", colour: "bg-[#d3a6cb]", seconds: 6, waits: -34 },
+  { name: "granite", colour: "bg-dot-sand", seconds: 4.1, waits: 12 },
+  { name: "thistle", colour: "bg-dot-moss", seconds: 4.9, waits: -12 },
+  { name: "heather", colour: "bg-dot-heather", seconds: 6, waits: -34 },
 ];
 
 /** Height of the line at each x, read once from the path itself. */

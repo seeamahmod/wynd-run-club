@@ -53,7 +53,7 @@ export function RacePage() {
               <li key={i} className="grid grid-cols-[64px_1fr] items-center gap-x-4 gap-y-1 border-t border-line py-4 lg:flex lg:flex-col lg:items-stretch lg:border-0 lg:py-0">
                 <span className="t-small text-mute max-lg:row-span-2">Week {i + 1}</span>
                 <span className="flex items-center gap-3 lg:h-56 lg:flex-col-reverse lg:items-stretch lg:justify-start lg:gap-2">
-                  <span aria-hidden="true" style={{ "--share": `${(week.long / longest) * 100}%` } as React.CSSProperties} className={`h-3 w-(--share) max-w-[70%] rounded-full lg:h-(--share) lg:max-h-[86%] lg:w-full lg:max-w-none lg:rounded-2xl ${i === 7 ? "bg-ochre" : i === 3 ? "bg-heather-soft" : "bg-heather"}`} />
+                  <span aria-hidden="true" style={{ "--share": `${(week.long / longest) * 84}%` } as React.CSSProperties} className={`h-3 w-(--share) rounded-full lg:h-(--share) lg:w-full lg:rounded-2xl ${i === 7 ? "bg-ochre" : i === 3 ? "bg-heather-soft" : "bg-heather"}`} />
                   <span className="font-medium whitespace-nowrap">{week.long} km</span>
                 </span>
                 <span className="t-small text-mute lg:mt-2">{week.session}</span>
