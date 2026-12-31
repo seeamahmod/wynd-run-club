@@ -50,7 +50,7 @@ function PlanCard({ plan, billing, heading: Heading }: { plan: Plan; billing: Bi
   const quiet = dark ? "text-on-forest" : "text-mute";
   const to = billing === "yearly" && plan.id === "club" ? `${plan.to}&billing=yearly` : plan.to;
   return (
-    <article className={`flex w-full flex-col gap-7 rounded-card p-6 md:p-8 lg:min-h-[502px] lg:gap-0 ${dark ? "on-dark bg-forest text-white" : "bg-white"}`}>
+    <article className={`flex w-full flex-col gap-7 rounded-card p-6 md:p-8 lg:min-h-[502px] lg:gap-8 ${dark ? "on-dark bg-forest text-white" : "bg-white"}`}>
       <div className="flex grow flex-col">
         <div className={`flex items-center justify-between ${dark ? "h-7.5" : "h-6.5"}`}>
           <Heading className="text-[18px] leading-[1.4] font-medium">{plan.name}</Heading>
